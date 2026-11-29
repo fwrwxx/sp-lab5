@@ -1,0 +1,39 @@
+# Build
+firmware/build/
+build/
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Video (local only — not pushed)
+*.mov
+*.mp4
+*.MP4
+*.MOV
+
+# Course PDF / local notes (not for repo)
+LR5-metodychka.pdf
+*.pdf
+docs/ALGORITHM.md
+
+# Tools / local binaries
+tools/bin/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+**/.DS_Store
+
+# Logs / temp sim
+*.log
+wokwi.vcd
+
+# Nested git metadata if present
+firmware/Middlewares/FreeRTOS/.git

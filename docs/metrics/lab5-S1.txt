@@ -1,0 +1,7 @@
+# ЛР5 / S1 (простій): старт → без навантаження → STATS
+# Форма B (Wokwi), 2026-11-27
+=== Lab 5: QP/C on FreeRTOS ===
+BOOT QP/C+FreeRTOS
+STAT name=imu n=1556 min_us=19998 avg_us=19999 max_us=20001
+STAT name=flash_log n=6 min_us=693 avg_us=712 max_us=741
+IMU jitter_min_us=-2 jitter_max_us=1 missed=0

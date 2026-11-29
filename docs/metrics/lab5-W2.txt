@@ -1,0 +1,15 @@
+# W2 — UART flood (STATS/TASKS), форма B / Wokwi, 2026-11-27
+# Висновок: без Q_onError, система відповідає, IMU avg≈20ms missed=0
+
+=== Lab 5: QP/C on FreeRTOS ===
+BOOT QP/C+FreeRTOS
+STAT name=imu n=219 min_us=19999 avg_us=19999 max_us=20000
+IMU jitter_min_us=-4 jitter_max_us=0 missed=0
+... (багато STATS / TASKS під час flood) ...
+STAT name=imu n=2337 min_us=16628 avg_us=20000 max_us=23370
+STAT name=flash_log n=9 min_us=693 avg_us=709 max_us=742
+STAT name=uart_cmd n=70 min_us=2102 avg_us=49467 max_us=59278
+IMU jitter_min_us=-3372 jitter_max_us=3370 missed=0
+
+# Під навантаженням: uart_cmd n=70, jitter зріс (±3.4 ms), missed=0, hang/Q_onError немає.
+# ERR unknown (HELP) — зайвий рядок при paste; не критично.

@@ -1,0 +1,37 @@
+=== Lab 5: QP/C on FreeRTOS ===
+BOOT QP/C+FreeRTOS
+STAT name=imu n=1556 min_us=19998 avg_us=19999 max_us=20001
+STAT name=flash_log n=6 min_us=693 avg_us=712 max_us=741
+IMU jitter_min_us=-2 jitter_max_us=1 missed=0
+OK RESET
+STAT name=imu n=3295 min_us=19983 avg_us=19999 max_us=20001
+STAT name=flash_log n=13 min_us=693 avg_us=707 max_us=741
+STAT name=uart_cmd n=1 min_us=11650 avg_us=11650 max_us=11650
+IMU jitter_min_us=-17 jitter_max_us=1 missed=0
+OK RESET
+OK LONG
+OK LONG
+OK LONG
+OK LONG
+OK LONG
+STAT name=imu n=1425 min_us=18748 avg_us=20026 max_us=22000
+STAT name=btn_latency n=16 min_us=28567 avg_us=134408 max_us=1574717
+STAT name=flash_log n=21 min_us=692 avg_us=1238 max_us=11335
+STAT name=uart_cmd n=6 min_us=1342 avg_us=3095 max_us=11645
+STAT name=long_op n=17 min_us=27239 avg_us=37286 max_us=38652
+IMU jitter_min_us=-1252 jitter_max_us=2000 missed=0
+=== AO / TASK STATE ===
+Cons prio=3 state=0 stack=12
+IDLE prio=0 state=1 stack=107
+Cap prio=1 state=2 stack=94
+Log prio=2 state=2 stack=90
+Bus prio=6 state=2 stack=71
+Sensor prio=5 state=2 stack=96
+Ctrl prio=4 state=2 stack=133
+STACK Cons free_words=12
+STACK IDLE free_words=107
+STACK Log free_words=90
+STACK Bus free_words=71
+STACK Sensor free_words=96
+STACK Ctrl free_words=133
+STACK Cap free_words=94

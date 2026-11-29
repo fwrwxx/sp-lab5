@@ -1,0 +1,23 @@
+# size firmware.elf (QP/C + FreeRTOS), make build 2026-11-27
+Memory region         Used Size  Region Size  %age Used
+             RAM:       10760 B        12 KB     87.57%
+           FLASH:       31508 B        32 KB     96.15%
+   text	   data	    bss	    dec	    hex	filename
+  31208	    300	  10456	  41964	   a3ec	build/firmware.elf
+
+# TASKS / STACK після S3 (Wokwi)
+=== AO / TASK STATE ===
+Cons prio=3 state=0 stack=12
+IDLE prio=0 state=1 stack=107
+Cap prio=1 state=2 stack=94
+Log prio=2 state=2 stack=90
+Bus prio=6 state=2 stack=71
+Sensor prio=5 state=2 stack=96
+Ctrl prio=4 state=2 stack=133
+STACK Cons free_words=12
+STACK IDLE free_words=107
+STACK Log free_words=90
+STACK Bus free_words=71
+STACK Sensor free_words=96
+STACK Ctrl free_words=133
+STACK Cap free_words=94
